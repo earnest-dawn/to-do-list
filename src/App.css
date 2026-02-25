@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --col1: #1a1a1a;        
+  --col2: #ffffff;        
+  --col3: #f7b502;        
+  --col4: #d2f702;        
+  --col5: #bb0404e1;        
+  --primary-glow: rgba(247, 181, 2, 0.4);
+  margin: 0px;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-image: linear-gradient(135deg, var(--col2), var(--col4));
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.to-do-app {
+  width: 100%;
+  max-width: 550px;
+  background-color: var(--col1);
+  margin-top: 60px;
+  padding: 40px;
+  border-radius: 24px;
+  color: white;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.to-do-app h2 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--col3);
+}
+
+.to-do-app h2 img {
+  width: 35px;
+  height: 35px;
+  filter: drop-shadow(0 0 5px var(--primary-glow));
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  background: #edeef0;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 15px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+button.add-btn {
+  border: none;
+  outline: none;
+  padding: 16px 50px;
+  background: var(--col3);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 40px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button.add-btn:hover {
+  background: #e0a402;
+}
+
+ul li {
+  list-style: none;
+  font-size: 17px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+    margin: 2%;
+
+}
+
+ul li::before {
+  content: '';
+  position: absolute;
+  height: 20px; 
+  width: 20px;
+  border-radius: 50%; 
+  background-image: url(assets/unchecked.png);
+  background-size:cover;
+  background-position: center;
+  left: -25px;
+  top: 3px;
+}
+
+
+ul li.checked{
+  color: var(--col5);
+  text-decoration: line-through;
+}
+
+ul li.checked::before {
+  background-image: url(assets/checked.png);
+
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ff4d4d;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.delete-btn:hover {
+  background: rgba(255, 77, 77, 0.1);
+}
